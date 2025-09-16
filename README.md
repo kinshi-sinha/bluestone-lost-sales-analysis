@@ -103,6 +103,6 @@ This project delivered real-world, data-backed insights to optimize Bluestone’
 
 ## Author
 
-**Maahi Prasad**  
+**Kinshi Sinha**  
 Data Analytics Intern – Bluestone  
-Final Year B.Tech – Mechanical Engineering
+Final Year B.Tech – Electronics and Communication Engineering
